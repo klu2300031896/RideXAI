@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RideXAI | Matching Result</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="result-page">
+
+        <div class="result-card">
+
+            <!-- Header -->
+
+            <div class="logo">
+                Ride<span>XAI</span>
+            </div>
+
+            <h1>Ride Matching Result</h1>
+
+            <p class="subtitle" id="requestTitle">
+                Analyzing your ride request...
+            </p>
+
+
+            <!-- Selected Vehicle -->
+
+            <div class="assigned-section">
+
+                <div class="vehicle-icon">
+                    🚗
+                </div>
+
+                <div>
+
+                    <p class="assigned-label">
+                        RECOMMENDED VEHICLE
+                    </p>
+
+                    <h2 id="selectedVehicle">
+                        --
+                    </h2>
+
+                    <p id="pickupDistance">
+                        Pickup Distance: --
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Feasible Vehicles -->
+
+            <div class="result-section">
+
+                <h2 class="section-title feasible-title">
+                    ✓ Feasible Vehicles
+                </h2>
+
+                <div id="acceptedVehicles">
+
+                    <p>
+                        Loading...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Rejected Vehicles -->
+
+            <div class="result-section">
+
+                <h2 class="section-title rejected-title">
+                    ✕ Rejected Vehicles
+                </h2>
+
+                <div id="rejectedVehicles">
+
+                    <p>
+                        Loading...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Explanation -->
+
+            <div class="explanation-section">
+
+                <h2>
+                    🧠 Why Was This Vehicle Selected?
+                </h2>
+
+                <div id="explanation">
+
+                    <p>
+                        Loading explanation...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Back -->
+
+            <button
+                class="back-button"
+                onclick="window.location.href='ride.html'"
+            >
+
+                ← Choose Another Request
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="result.js"></script>
+
+</body>
+
+</html>

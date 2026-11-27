@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RideXAI | Create Account</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <div class="logo">Ride<span>XAI</span></div>
+            <h1>Create Account</h1>
+            <p class="subtitle">Join the RideXAI platform</p>
+            <form id="signupForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="Enter your full name" maxlength="100" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email" maxlength="255" autocomplete="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="At least 8 characters" minlength="8" autocomplete="new-password" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" placeholder="Re-enter your password" minlength="8" autocomplete="new-password" required>
+                </div>
+                <button type="submit" class="login-button">Create Account</button>
+                <p id="signupMessage" class="auth-message" role="status"></p>
+            </form>
+            <p class="signup-text">Already have an account? <a href="index.html">Sign In</a></p>
+        </div>
+    </div>
+    <script src="signup.js"></script>
+</body>
+</html>

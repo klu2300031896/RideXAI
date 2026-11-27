@@ -1,0 +1,7 @@
+vehicle_id,current_x,current_y,capacity,occupied_seats
+V1,1,3,4,1
+V2,5,5,4,3
+V3,2,7,4,0
+V4,7,3,6,2
+V5,4,8,4,1
+V6,6,6,6,4

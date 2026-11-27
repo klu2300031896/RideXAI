@@ -1,0 +1,790 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef4ff;
+    color: #1e293b;
+}
+
+/* =========================
+   LOGIN PAGE
+========================= */
+
+.login-container {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #2563eb,
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #0f172a,
+            #1e3a8a
+        );
+}
+
+/* =========================
+   LOGIN CARD
+========================= */
+
+.login-card {
+    width: 420px;
+
+    padding: 45px 40px;
+
+    background: rgba(255, 255, 255, 0.98);
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.30);
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+    text-align: center;
+
+    font-size: 34px;
+
+    font-weight: 800;
+
+    color: #0f172a;
+
+    margin-bottom: 25px;
+}
+
+.logo span {
+    color: #2563eb;
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.login-card h1 {
+    text-align: center;
+
+    font-size: 28px;
+
+    margin-bottom: 8px;
+
+    color: #0f172a;
+}
+
+.subtitle {
+    text-align: center;
+
+    color: #64748b;
+
+    font-size: 14px;
+
+    margin-bottom: 32px;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    margin-bottom: 8px;
+
+    color: #334155;
+}
+
+.form-group input {
+    width: 100%;
+
+    padding: 14px 15px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 15px;
+
+    background: #f8fafc;
+
+    transition: 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #2563eb;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.login-button {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.login-button:hover {
+    background: #1d4ed8;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* =========================
+   SIGN UP
+========================= */
+
+.signup-text {
+    text-align: center;
+
+    margin-top: 25px;
+
+    font-size: 14px;
+
+    color: #64748b;
+}
+
+.signup-text a {
+    color: #2563eb;
+
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+.signup-text a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 500px) {
+
+    .login-card {
+        width: 100%;
+
+        padding: 35px 25px;
+    }
+
+    .logo {
+        font-size: 30px;
+    }
+
+    .login-card h1 {
+        font-size: 24px;
+    }
+}
+/* =========================================
+   RIDE REQUEST PAGE
+========================================= */
+
+.ride-page {
+    min-height: 100vh;
+
+    padding: 50px 20px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #2563eb,
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #0f172a,
+            #1e3a8a
+        );
+}
+
+
+.ride-card {
+    width: 850px;
+    max-width: 100%;
+
+    margin: 0 auto;
+
+    padding: 40px;
+
+    background: rgba(255, 255, 255, 0.98);
+
+    border-radius: 24px;
+
+    box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.30);
+}
+
+
+/* Logo */
+
+.ride-card .logo {
+    margin-bottom: 10px;
+}
+
+
+/* Page heading */
+
+.ride-card h1 {
+    text-align: center;
+
+    font-size: 30px;
+
+    color: #0f172a;
+
+    margin-bottom: 8px;
+}
+
+
+.ride-card .subtitle {
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+
+/* Request card */
+
+.request-card {
+
+    padding: 24px;
+
+    margin-bottom: 20px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 16px;
+
+    transition: all 0.2s ease;
+}
+
+
+.request-card:hover {
+
+    transform: translateY(-3px);
+
+    border-color: #2563eb;
+
+    box-shadow:
+        0 10px 25px rgba(37, 99, 235, 0.12);
+}
+
+
+/* Request header */
+
+.request-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 18px;
+}
+
+
+.request-header h2 {
+
+    margin: 0;
+
+    color: #2563eb;
+
+    font-size: 22px;
+}
+
+
+.request-header span {
+
+    padding: 6px 12px;
+
+    background: #dbeafe;
+
+    color: #1d4ed8;
+
+    border-radius: 20px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* Request information */
+
+.request-card p {
+
+    margin: 10px 0;
+
+    color: #475569;
+
+    font-size: 15px;
+}
+
+
+/* Select button */
+
+.select-ride-button {
+
+    width: 100%;
+
+    margin-top: 15px;
+
+    padding: 13px 20px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.select-ride-button:hover {
+
+    background: #1d4ed8;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 8px 18px rgba(37, 99, 235, 0.25);
+}
+
+
+/* Back button */
+
+.back-text {
+
+    text-align: center;
+
+    margin-top: 25px;
+}
+
+
+.back-text a {
+
+    color: #2563eb;
+
+    text-decoration: none;
+
+    font-weight: 600;
+}
+
+
+.back-text a:hover {
+
+    text-decoration: underline;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .ride-page {
+
+        padding: 25px 12px;
+
+    }
+
+    .ride-card {
+
+        padding: 25px 18px;
+
+    }
+
+    .ride-card h1 {
+
+        font-size: 24px;
+
+    }
+
+    .request-card {
+
+        padding: 18px;
+
+    }
+
+}
+
+/* Authentication messages and account controls */
+.auth-message {
+    min-height: 18px;
+    margin-top: 12px;
+    text-align: center;
+    font-size: 13px;
+    color: #475569;
+}
+.auth-message.error { color: #dc2626; }
+.auth-message.success { color: #15803d; }
+.welcome-user {
+    text-align: right;
+    color: #2563eb;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+.text-button {
+    border: 0;
+    background: transparent;
+    color: #2563eb;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.text-button:hover { text-decoration: underline; }
+
+.book-button {
+    background: #16a34a;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.book-button:hover {
+    background: #15803d;
+}
+
+.book-button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   RIDEXAI - MATCHING RESULTS PAGE
+========================================= */
+
+.result-page {
+    min-height: 100vh;
+    padding: 45px 20px;
+    background:
+        radial-gradient(circle at top left, #dbeafe, transparent 35%),
+        linear-gradient(135deg, #f1f5ff, #e0eaff);
+}
+
+.result-card {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 20px 55px rgba(30, 64, 175, 0.12);
+}
+
+/* Header */
+
+.result-card .logo {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 25px;
+}
+
+.result-card h1 {
+    text-align: center;
+    font-size: 30px;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.result-card .subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 35px;
+}
+
+/* Recommended Vehicle */
+
+.assigned-section {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 28px;
+    margin-bottom: 35px;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    border: 1px solid #bfdbfe;
+    border-radius: 18px;
+}
+
+.vehicle-icon {
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: #ffffff;
+    border-radius: 18px;
+    font-size: 38px;
+}
+
+.assigned-label {
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    margin-bottom: 8px;
+}
+
+.assigned-section h2 {
+    color: #1e3a8a;
+    font-size: 30px;
+    margin-bottom: 7px;
+}
+
+#pickupDistance {
+    color: #475569;
+    font-size: 14px;
+}
+
+/* Sections */
+
+.result-section {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 21px;
+    margin-bottom: 18px;
+}
+
+.feasible-title {
+    color: #15803d;
+}
+
+.rejected-title {
+    color: #dc2626;
+}
+
+/* Vehicle Cards */
+
+#acceptedVehicles > div,
+#rejectedVehicles > div {
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    background: #f8fafc;
+    transition: 0.2s ease;
+}
+
+#acceptedVehicles > div:hover {
+    border-color: #93c5fd;
+    background: #eff6ff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.08);
+}
+
+#rejectedVehicles > div {
+    background: #fff7f7;
+    border-color: #fecaca;
+}
+
+/* Vehicle Details */
+
+#acceptedVehicles p,
+#rejectedVehicles p {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 5px;
+}
+
+/* Book Now Button */
+
+.book-button {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 24px;
+    border: none;
+    border-radius: 9px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.book-button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(37, 99, 235, 0.2);
+}
+
+.book-button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Explanation */
+
+.explanation-section {
+    padding: 25px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background: #f5f3ff;
+    border: 1px solid #ddd6fe;
+    border-radius: 16px;
+}
+
+.explanation-section h2 {
+    color: #5b21b6;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+#explanation p {
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 7px;
+}
+
+/* Booking Confirmation */
+
+.booking-confirmation {
+    padding: 25px;
+    margin: 25px 0;
+    background: #ecfdf5;
+    border: 1px solid #86efac;
+    border-radius: 16px;
+    color: #166534;
+}
+
+.booking-confirmation h2 {
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.booking-confirmation p {
+    margin: 7px 0;
+    font-size: 14px;
+}
+
+/* Back Button */
+
+.back-button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.back-button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    .result-page {
+        padding: 20px 12px;
+    }
+
+    .result-card {
+        padding: 25px 18px;
+        border-radius: 17px;
+    }
+
+    .result-card h1 {
+        font-size: 24px;
+    }
+
+    .assigned-section {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .vehicle-icon {
+        width: 58px;
+        height: 58px;
+        font-size: 29px;
+    }
+
+    .assigned-section h2 {
+        font-size: 25px;
+    }
+
+    .explanation-section {
+        padding: 18px;
+    }
+}
